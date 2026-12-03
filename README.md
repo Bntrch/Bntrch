@@ -8,6 +8,12 @@
 
 </div>
 
+<div align="center">
+  <img src="./haithem-banner.png" width="100%" alt="Haithem Benterrouche - Developer Banner" />
+</div>
+
+<br/>
+
 ---
 
 ## 👨🏻‍💻 About Me
