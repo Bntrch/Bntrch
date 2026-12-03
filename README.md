@@ -68,9 +68,6 @@
 
 ## 📊 GitHub Statistics
 
-
-## 📊 GitHub Statistics
-
 <div align="center">
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api?username=bntrch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
