@@ -92,26 +92,6 @@
 
 ---
 
-## 🤝 Let's Connect!
-
-<div align="center">
-
-<a href="mailto:benterrouchehaitem@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/haithem-benterrouche-7823a53a9/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://www.instagram.com/bntrch/">
-<img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-</div>
-
----
-
 <div align="center">
 
 ### ✨ "Code. Learn. Build. Repeat." 🚀
