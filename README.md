@@ -86,10 +86,6 @@
 
 <img width="48%" src="https://streak-stats.demolab.com?user=bntrch&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-<br/><br/>
-
-
-
 </div>
 
 <div align="center">
