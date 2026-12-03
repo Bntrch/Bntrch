@@ -1,76 +1,91 @@
-<h1 align="center">Hello<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="60px"> I'm Soumyajit Behera</h1>
+&#x20;\<h1 align="center">Hello 👋, I'm Haithem Benterrouche\</h1>
 
-<!--
-**soumyajit4419/soumyajit4419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started: -->
+\<h3 align="center">💻 Full Stack Developer | IT Technician | Technology Enthusiast\</h3>
 
-<div align="center">
-  <img src ="./banner.png" />
-  
-</div>
+\<div align="center">
+&#x20; \<img src="./banner.png" alt="Haithem Benterrouche GitHub Banner" width="100%" />
+\</div>
 
- <br/>
+\<br/>
 
-## 👨🏻‍💻 About Me:
+## 👨🏻‍💻 About Me
 
-<img  src="./thoughtworks-gif_dribbble.gif" height="290px" align="right" />
+\<img src="./thoughtworks-gif_dribbble.gif" height="260px" align="right" alt="Coding animation" />
 
-- 🙋‍♂️ All about me is at **[My Website](https://soumyajit.vercel.app/)**
+- 👨‍💻 I'm **Haithem Benterrouche**, a Full Stack Developer and IT Technician.
+- 💼 Currently working as an **IT Technician at Flynbeds**.
+- 🎓 Bachelor's Degree in **Computer Science – Information Systems**.
+- 🏛️ Graduated from **Badji Mokhtar University, Annaba**.
+- 🌱 Passionate about web development, software engineering, and IT infrastructure.
+- 🔭 Working on improving my development skills and building useful digital solutions.
+- 👯 Open to collaborating on interesting development projects.
+- 💬 Feel free to talk to me about web development, programming, and technology.
+- ⚡ Fun fact: I enjoy turning complex problems into simple solutions.
 
-- 🔭 I’m currently working on `Something Intresting`.
+\<br/>
 
-- 🌱 I’m currently learning `MERN Stack`
+## 🛠️ Technologies and Tools I Use
 
-- 👯 I’m looking to collaborate for `Dev Projects`
+\<!-- Add or remove technologies according to your actual experience -->
 
-- 🤔 I’m looking for help with `Competitive Programming`
+\<p align="left">   \<img alt="HTML5" src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" height="27"/>   \<img alt="CSS3" src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" height="27"/>   \<img alt="JavaScript" src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" height="27"/>   \<img alt="React" src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" height="27"/>   \<img alt="Node.js" src="[https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge\&logo=node.js\&logoColor=white)" height="27"/>   \<img alt="Express.js" src="[https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge\&logo=express\&logoColor=white)" height="27"/>   \<img alt="PHP" src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" height="27"/>   \<img alt="MySQL" src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" height="27"/>   \<img alt="MongoDB" src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" height="27"/>   \<img alt="Git" src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" height="27"/>   \<img alt="GitHub" src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" height="27"/>   \<img alt="Linux" src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" height="27"/>   \<img alt="VS Code" src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" height="27"/> \</p>
 
-- 💬 Ask me about anything, Except Maths :sweat_smile:
+\<br/>
 
-- 👨‍💻 Life Hack: Learn new tech :fire: and share what you have learned :tada:
+## 💼 Professional Experience
 
-- ⚡ Fun fact: I waste most of my time playing games
+**IT Technician – Flynbeds**
 
-## 🛠️ Technologies and Tools I use:
+- Providing technical support and IT assistance.
+- Working with IT systems and troubleshooting technical issues.
+- Contributing to the reliability of IT infrastructure.
 
-<p>
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="25px"/>
-<img alt="Javascript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"  height="25px"/>
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="25px"/>
-<img alt="NextJs" src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" height="25px"/>
-<img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white"  height="25px"/>
-<img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white"  height="25px"/>
-<img alt="npm" src="https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white" height="25px"/>
-<img alt="redux" src="https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white" height="25px"/>
- <img alt="Express" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" height="25px"/>
-<img alt="Tailwidcss" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" height="25px"/>
-<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" height="25px"/>
-<img alt="Material UI" src="https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white" height="25px"/>
-<img alt="Python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" height="25px"/>
-<img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white"  height="25px"/>
-<img alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="25px"/>
-<img alt="Css3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="25px"/>
-<img alt="Jquery" src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white" height="25px"/>
-<img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" height="25px"/>
-<img alt="Brave browser" src="https://img.shields.io/badge/-Brave_Browser-FB542B?style=flat-square&logo=brave&logoColor=white" height="25px"/>
-<img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white" height="25px"/>
- <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" height="25px"/>
- <img alt="postman" src="https://img.shields.io/badge/-Postman-00C7B7?style=flat-square&logo=postman&logoColor=white" height="25px"/>
- <img alt="Heroku" src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=white" height="25px"/>
-</p>
+**Full Stack Development**
 
-## ❤️ Let's get connected:
+- Building web applications and digital solutions.
+- Working across frontend and backend development.
+- Continuously exploring modern development technologies.
 
-<p><a href="https://soumyajit.vercel.app/" target="_blank"><img alt="Github" src="https://img.shields.io/badge/Soumyajit.tech-9146FF.svg?&style=for-the-badge&logo=appveyor&logoColor=white" height="30px" /></a> <a href="https://twitter.com/soumyajit4419" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white"  height="30px"/></a> <a href="https://www.linkedin.com/in/soumyajit4419/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"  height="30px"/></a> <a href="https://soumyajitblogs.vercel.app/" target="_blank"><img alt="Blog" src="https://img.shields.io/badge/Blog-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"  height="30px"/></a> <a href="https://www.instagram.com/soumyajit4419" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"  height="30px"/></a>
-</p>
+\<br/>
 
-## 🤝 Support Me:
+## 🎓 Education
 
-<a href="https://www.buymeacoffee.com/soumyajit4419" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-violet.png" alt="Buy Me A Coffee" height="60px" width="200px"></a>
+**Bachelor's Degree in Computer Science – Information Systems**
 
-## 📊 My GitHub Data:
+Badji Mokhtar University – Annaba, Algeria.
 
-<div align="center">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=soumyajit4419&show_icons=true" />
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=soumyajit4419&" alt="soumyajit" />
-</div>
+\<br/>
+
+## 🚀 Featured Projects
+
+Here are some projects that showcase my development skills:
+
+- 🔹 **Project 1:** [Project Name](PROJECT_URL) – Short project description.
+- 🔹 **Project 2:** [Project Name](PROJECT_URL) – Short project description.
+- 🔹 **Project 3:** [Project Name](PROJECT_URL) – Short project description.
+
+\<br/>
+
+## ❤️ Let's Get Connected
+
+\<p align="left">   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-9146FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-9146FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" height="30"/>   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="30"/>   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" height="30"/>   \</a> \</p>
+
+\<br/>
+
+## 📊 My GitHub Statistics
+
+\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170px"/>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" height="170px"/> \</div>
+
+\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170px"/> \</div>
+
+\<br/>
+
+\<div align="center">
+
+### ✨ "Code. Learn. Build. Repeat." 🚀
+
+**Thanks for visiting my GitHub profile!**
+
+⭐ Feel free to explore my repositories and connect with me.
+
+\</div>
