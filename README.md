@@ -6,13 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;IT+Technician+at+Flynbeds;Always+Learning+New+Technologies;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
 
-</div>
-
-<div align="center">
-  <img src="./haithem-banner.png" width="100%" alt="Haithem Benterrouche - Developer Banner" />
-</div>
-
-<br/>
 
 ---
 
