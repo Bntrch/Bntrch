@@ -10,16 +10,6 @@
 
 ---
 
-## Profile
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=bntrch&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128427991%3Fu%3D99748eda075612d74c7380617d19e523d97b4160%26v%3D4" alt="Haithem Benterrouche GitHub Profile" width="100%" />
-</p>
-
-**Haithem BENTERROUCHE** · Product-minded developer
-
----
-
 ## 👨🏻‍💻 About Me
 
 <img align="right" alt="Haithem Coding Animation" width="300" src="./haithem_coding_avatar.gif" />
