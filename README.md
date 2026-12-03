@@ -12,9 +12,7 @@
 
 ## 👨🏻‍💻 About Me
 
-\<table>
-\<tr>
-\<td width="65%" valign="middle">
+\<table> \<tr> \<td width="65%" valign="middle">
 
 - 👋 I'm **Haithem Benterrouche**, a Full Stack Developer and IT Technician.
 - 💼 Currently working as an **IT Technician at Flynbeds**.
@@ -26,22 +24,17 @@
 - 💬 Ask me about programming, web development, and IT.
 - ⚡ Fun fact: I turn coffee into code ☕
 
-\</td>
-\<td width="35%" align="center" valign="middle">
+\</td> \<td width="35%" align="center" valign="middle">
 
 \<img src="./haithem_coding_avatar.gif" width="280" alt="Haithem Coding Animation" />
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-\<div align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,mysql,mongodb,git,github,vscode,linux&perline=7](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,mysql,mongodb,git,github,vscode,linux\&perline=7)" alt="Technology icons"/>
-\</div>
+\<div align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,mysql,mongodb,git,github,vscode,linux&perline=7](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,mysql,mongodb,git,github,vscode,linux\&perline=7)" alt="Technology icons"/> \</div>
 
 ---
 
