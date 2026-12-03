@@ -58,10 +58,25 @@
 
 ---
 
+
 ## 🛠️ Technologies & Tools
 
+### 🎨 Frontend Development
+
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,mysql,mongodb,git,github,vscode,linux&perline=7" alt="Technology icons"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&perline=7" alt="Frontend technologies"/>
+</div>
+
+### ⚙️ Backend Development
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,mysql,mongodb&perline=7" alt="Backend technologies"/>
+</div>
+
+### 🔧 Tools & Other Technologies
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=7" alt="Development tools"/>
 </div>
 
 ---
