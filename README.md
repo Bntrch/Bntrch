@@ -88,7 +88,7 @@
 
 <br/><br/>
 
-<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bntrch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
 
 </div>
 
