@@ -78,42 +78,6 @@
 
 ---
 
-## 💼 Professional Experience
-
-### 💻 IT Technician – Flynbeds
-
-- Providing technical support and IT assistance.
-- Troubleshooting technical issues.
-- Supporting IT systems and infrastructure.
-- Helping maintain reliable technical operations.
-
-### 🚀 Full Stack Developer
-
-- Developing modern web applications.
-- Working on frontend and backend solutions.
-- Building practical and user-friendly digital experiences.
-- Continuously improving software development skills.
-
----
-
-## 🎓 Education
-
-**Bachelor's Degree in Computer Science – Information Systems**
-
-🏛️ Badji Mokhtar University, Annaba – Algeria.
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-Explore my repositories to discover my projects and development work.
-
-</div>
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -127,10 +91,6 @@ Explore my repositories to discover my projects and development work.
 <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bntrch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 </div>
-
----
-
-## 🐍 GitHub Contribution Snake
 
 <div align="center">
 
