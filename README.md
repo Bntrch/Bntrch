@@ -60,8 +60,6 @@
 
 ---
 
-## 🐍 My GitHub Contribution Snake
-
 <div align="center">
 
 <picture>
