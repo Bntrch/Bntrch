@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # Hello <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30"/> I'm Haithem Benterrouche
 
@@ -8,6 +7,16 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;IT+Technician+at+Flynbeds;Always+Learning+New+Technologies;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
 
 </div>
+
+---
+
+## Profile
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=bntrch&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F128427991%3Fu%3D99748eda075612d74c7380617d19e523d97b4160%26v%3D4" alt="Haithem Benterrouche GitHub Profile" width="100%" />
+</p>
+
+**Haithem BENTERROUCHE** · Product-minded developer
 
 ---
 
@@ -77,11 +86,11 @@ Explore my repositories to discover my projects and development work.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bntrch&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bntrch&theme=tokyonight&hide_border=true" />
 
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bntrch&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -91,16 +100,16 @@ Explore my repositories to discover my projects and development work.
 
 <div align="center">
 
-<a href="YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-9146FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="mailto:benterrouchehaitem@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/haithem-benterrouche-7823a53a9/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://www.instagram.com/bntrch/">
+  <img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 </div>
@@ -111,7 +120,7 @@ Explore my repositories to discover my projects and development work.
 
 ### ✨ "Code. Learn. Build. Repeat." 🚀
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=bntrch&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
 
 **Thanks for visiting my GitHub profile!**
 
