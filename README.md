@@ -1,7 +1,10 @@
 
+
 <div align="center">
 
-# Hello 👋 I'm Haithem Benterrouche
+# Hello <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35" /> I'm Haithem Benterrouche
+
+</div>
 
 ### 💻 Full Stack Developer | IT Technician | Technology Enthusiast
 
