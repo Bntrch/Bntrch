@@ -23,13 +23,16 @@
 
 ---
 
+
 ## 👨🏻‍💻 About Me
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+<div align="center">
 
-<ul align="left">
+<img src="./haithem_coding_avatar.gif" width="220" alt="Haithem Coding Animation"/>
+
+</div>
+
+<ul>
 <li>👋 I'm <strong>Haithem Benterrouche</strong>, a Full Stack Developer and IT Technician.</li>
 <li>💼 Currently working as an <strong>IT Technician at Flynbeds</strong>.</li>
 <li>🎓 Bachelor's Degree in <strong>Computer Science – Information Systems</strong>.</li>
@@ -40,6 +43,7 @@
 <li>💬 Ask me about programming, web development, and IT.</li>
 <li>⚡ Fun fact: I turn coffee into code ☕</li>
 </ul>
+
 
 </td>
 <td width="35%" align="center" valign="middle">
