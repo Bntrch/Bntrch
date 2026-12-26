@@ -47,19 +47,6 @@
 
 ---
 
-
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="./haithem_coding_avatar.gif" width="260" alt="Haithem Coding Animation"/>
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🛠️ Technologies & Tools
 
 <h3 align="center">🎨 Frontend Development</h3>
