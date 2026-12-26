@@ -81,9 +81,9 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-stats-extended.vercel.app/api?username=bntrch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=bntrch&show_icons=true&theme=dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00&text_color=FFFFFF&bg_color=0D1117" alt="GitHub Stats"/>
 
-<img width="48%" src="https://streak-stats.demolab.com?user=bntrch&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=bntrch&theme=dark&hide_border=true&background=0D1117&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00&sideLabels=FF8C00&currStreakNum=FF8C00&sideNums=FF8C00&dates=AAAAAA" alt="GitHub Streak"/>
 
 </div>
 
