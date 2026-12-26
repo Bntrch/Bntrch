@@ -3,8 +3,6 @@
 
 <h1>Hello <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35"/> I'm Haithem Benterrouche</h1>
 
-<h3>💻 Full Stack Developer | IT Technician | Technology Enthusiast</h3>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FF8C00&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;IT+Technician+at+Flynbeds;Always+Learning+New+Technologies;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG"/>
 
 <br/>
