@@ -23,10 +23,6 @@
 
 ---
 
-
-
----
-
 ## 👨🏻‍💻 About Me
 
 <img align="right" width="38%" src="./haithem_coding_avatar.gif" alt="Haithem Coding Animation"/>
