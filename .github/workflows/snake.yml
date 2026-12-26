@@ -1,13 +1,10 @@
 
-name: Generate Contribution Snake
+name: Generate Orange Contribution Snake
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
@@ -17,16 +14,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake Animation
+      - name: Generate Orange Snake
         uses: Platane/snk@v3
         with:
           github_user_name: bntrch
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23FF8C00&color_dots=%230D1117,%23331A00,%23663300,%23CC6600,%23FF8C00
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FF8C00&color_dots=%230D1117,%23331A00,%23663300,%23CC6600,%23FF8C00
 
       - name: Push Snake Animation
-        uses: crazy-max/ghaction-github-pages@v3.2.0
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
